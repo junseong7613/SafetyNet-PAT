@@ -1,0 +1,487 @@
+{
+  "benchmark_name": "Synthetic Perturbation Stress Benchmark (test_vault_pat_v3, n=192)",
+  "n_images": 192,
+  "n_contaminated_fovs": 33,
+  "n_clean_fovs": 159,
+  "arms": {
+    "cellpose_cyto3_raw": {
+      "arm": "cellpose_cyto3_raw",
+      "n_images": 192,
+      "panoptic_3class": {
+        "mPQ": 0.1426,
+        "mPQ_ci95": [
+          0.1315,
+          0.1522
+        ],
+        "per_class": {
+          "live": {
+            "tp": 7010,
+            "fp": 7476,
+            "fn": 3586,
+            "sq": 0.7651,
+            "rq": 0.559,
+            "pq": 0.4277,
+            "pq_ci95": [
+              0.3945,
+              0.4567
+            ]
+          },
+          "dead": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1191,
+            "sq": 0.0,
+            "rq": 0.0,
+            "pq": 0.0,
+            "pq_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "debris": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1362,
+            "sq": 0.0,
+            "rq": 0.0,
+            "pq": 0.0,
+            "pq_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "panoptic_cell_binary_agnostic": {
+        "SQ": 0.7603,
+        "RQ": 0.5521,
+        "PQ": 0.4198,
+        "PQ_ci95": [
+          0.388,
+          0.4475
+        ]
+      },
+      "open_set": {
+        "a_ose_iou01": 856,
+        "a_ose_iou01_ci95": [
+          696.0,
+          1031.0
+        ],
+        "a_ose_iou05": 686,
+        "a_ose_debris_to_cell": 733,
+        "a_ose_microbe_to_cell": 123,
+        "total_gt_confounders": 1463,
+        "wilderness_impact": 0.0628,
+        "wilderness_impact_ci95": [
+          0.0511,
+          0.0758
+        ],
+        "p_known": 0.5321,
+        "p_known_plus_unknown": 0.5007
+      },
+      "contamination_clopper_pearson": {
+        "supported": false,
+        "note": "Closed-world cell segmenter without microbial contamination head"
+      },
+      "latency_ms": {
+        "mean": 1577.18,
+        "p50": 1514.32,
+        "p95": 2415.53
+      }
+    },
+    "cellpose_livecell_raw": {
+      "arm": "cellpose_livecell_raw",
+      "n_images": 192,
+      "panoptic_3class": {
+        "mPQ": 0.1507,
+        "mPQ_ci95": [
+          0.1394,
+          0.1604
+        ],
+        "per_class": {
+          "live": {
+            "tp": 5907,
+            "fp": 3440,
+            "fn": 4689,
+            "sq": 0.7633,
+            "rq": 0.5924,
+            "pq": 0.4522,
+            "pq_ci95": [
+              0.4181,
+              0.4811
+            ]
+          },
+          "dead": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1191,
+            "sq": 0.0,
+            "rq": 0.0,
+            "pq": 0.0,
+            "pq_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "debris": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1362,
+            "sq": 0.0,
+            "rq": 0.0,
+            "pq": 0.0,
+            "pq_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "panoptic_cell_binary_agnostic": {
+        "SQ": 0.7588,
+        "RQ": 0.5758,
+        "PQ": 0.437,
+        "PQ_ci95": [
+          0.4036,
+          0.4656
+        ]
+      },
+      "open_set": {
+        "a_ose_iou01": 173,
+        "a_ose_iou01_ci95": [
+          135.0,
+          214.0
+        ],
+        "a_ose_iou05": 111,
+        "a_ose_debris_to_cell": 127,
+        "a_ose_microbe_to_cell": 46,
+        "total_gt_confounders": 1463,
+        "wilderness_impact": 0.0189,
+        "wilderness_impact_ci95": [
+          0.0144,
+          0.0243
+        ],
+        "p_known": 0.6633,
+        "p_known_plus_unknown": 0.651
+      },
+      "contamination_clopper_pearson": {
+        "supported": false,
+        "note": "Closed-world cell segmenter without microbial contamination head"
+      },
+      "latency_ms": {
+        "mean": 487.62,
+        "p50": 402.0,
+        "p95": 1115.84
+      }
+    },
+    "cellpose_cyto3_physical_gate": {
+      "arm": "cellpose_cyto3_physical_gate",
+      "n_images": 192,
+      "panoptic_3class": {
+        "mPQ": 0.1427,
+        "mPQ_ci95": [
+          0.1328,
+          0.1527
+        ],
+        "per_class": {
+          "live": {
+            "tp": 7009,
+            "fp": 7450,
+            "fn": 3587,
+            "sq": 0.7652,
+            "rq": 0.5595,
+            "pq": 0.4281,
+            "pq_ci95": [
+              0.3985,
+              0.458
+            ]
+          },
+          "dead": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1191,
+            "sq": 0.0,
+            "rq": 0.0,
+            "pq": 0.0,
+            "pq_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "debris": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1362,
+            "sq": 0.0,
+            "rq": 0.0,
+            "pq": 0.0,
+            "pq_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "panoptic_cell_binary_agnostic": {
+        "SQ": 0.7603,
+        "RQ": 0.5526,
+        "PQ": 0.4202,
+        "PQ_ci95": [
+          0.3914,
+          0.449
+        ]
+      },
+      "open_set": {
+        "a_ose_iou01": 856,
+        "a_ose_iou01_ci95": [
+          700.0,
+          1021.0
+        ],
+        "a_ose_iou05": 686,
+        "a_ose_debris_to_cell": 733,
+        "a_ose_microbe_to_cell": 123,
+        "total_gt_confounders": 1463,
+        "wilderness_impact": 0.0629,
+        "wilderness_impact_ci95": [
+          0.0512,
+          0.0765
+        ],
+        "p_known": 0.5331,
+        "p_known_plus_unknown": 0.5016
+      },
+      "contamination_clopper_pearson": {
+        "supported": false,
+        "note": "Closed-world cell segmenter without microbial contamination head"
+      },
+      "latency_ms": {
+        "mean": 1667.89,
+        "p50": 1604.3,
+        "p95": 2516.43
+      }
+    },
+    "cellpose_cyto3_pat_stage3_hybrid": {
+      "arm": "cellpose_cyto3_pat_stage3_hybrid",
+      "n_images": 192,
+      "panoptic_3class": {
+        "mPQ": 0.376,
+        "mPQ_ci95": [
+          0.3614,
+          0.3911
+        ],
+        "per_class": {
+          "live": {
+            "tp": 6911,
+            "fp": 1956,
+            "fn": 3685,
+            "sq": 0.7665,
+            "rq": 0.7102,
+            "pq": 0.5443,
+            "pq_ci95": [
+              0.5206,
+              0.5671
+            ]
+          },
+          "dead": {
+            "tp": 187,
+            "fp": 346,
+            "fn": 1004,
+            "sq": 0.632,
+            "rq": 0.2169,
+            "pq": 0.1371,
+            "pq_ci95": [
+              0.1162,
+              0.1584
+            ]
+          },
+          "debris": {
+            "tp": 634,
+            "fp": 67,
+            "fn": 728,
+            "sq": 0.7268,
+            "rq": 0.6146,
+            "pq": 0.4467,
+            "pq_ci95": [
+              0.4146,
+              0.4769
+            ]
+          }
+        }
+      },
+      "panoptic_cell_binary_agnostic": {
+        "SQ": 0.7629,
+        "RQ": 0.67,
+        "PQ": 0.5112,
+        "PQ_ci95": [
+          0.489,
+          0.5321
+        ]
+      },
+      "open_set": {
+        "a_ose_iou01": 20,
+        "a_ose_iou01_ci95": [
+          11.0,
+          30.0
+        ],
+        "a_ose_iou05": 3,
+        "a_ose_debris_to_cell": 8,
+        "a_ose_microbe_to_cell": 12,
+        "total_gt_confounders": 1463,
+        "wilderness_impact": 0.0021,
+        "wilderness_impact_ci95": [
+          0.0012,
+          0.0033
+        ],
+        "p_known": 0.7567,
+        "p_known_plus_unknown": 0.7551
+      },
+      "contamination_clopper_pearson": {
+        "supported": true,
+        "tp": 32,
+        "fp": 1,
+        "fn": 1,
+        "tn": 158,
+        "sensitivity": {
+          "k": 32,
+          "n": 33,
+          "rate": 0.9697,
+          "rate_pct": 96.97,
+          "ci95_lo_pct": 84.24,
+          "ci95_hi_pct": 99.92
+        },
+        "specificity": {
+          "k": 158,
+          "n": 159,
+          "rate": 0.9937,
+          "rate_pct": 99.37,
+          "ci95_lo_pct": 96.55,
+          "ci95_hi_pct": 99.98
+        },
+        "precision": {
+          "k": 32,
+          "n": 33,
+          "rate": 0.9697,
+          "rate_pct": 96.97,
+          "ci95_lo_pct": 84.24,
+          "ci95_hi_pct": 99.92
+        }
+      },
+      "latency_ms": {
+        "mean": 1941.11,
+        "p50": 1809.1,
+        "p95": 2864.5
+      }
+    },
+    "pat_v6_unified": {
+      "arm": "pat_v6_unified",
+      "n_images": 192,
+      "panoptic_3class": {
+        "mPQ": 0.6399,
+        "mPQ_ci95": [
+          0.6297,
+          0.6516
+        ],
+        "per_class": {
+          "live": {
+            "tp": 7932,
+            "fp": 2406,
+            "fn": 2664,
+            "sq": 0.7595,
+            "rq": 0.7578,
+            "pq": 0.5755,
+            "pq_ci95": [
+              0.5563,
+              0.5957
+            ]
+          },
+          "dead": {
+            "tp": 1016,
+            "fp": 193,
+            "fn": 175,
+            "sq": 0.7691,
+            "rq": 0.8467,
+            "pq": 0.6511,
+            "pq_ci95": [
+              0.6328,
+              0.6701
+            ]
+          },
+          "debris": {
+            "tp": 1136,
+            "fp": 117,
+            "fn": 226,
+            "sq": 0.7976,
+            "rq": 0.8688,
+            "pq": 0.693,
+            "pq_ci95": [
+              0.6713,
+              0.7125
+            ]
+          }
+        }
+      },
+      "panoptic_cell_binary_agnostic": {
+        "SQ": 0.7606,
+        "RQ": 0.7671,
+        "PQ": 0.5834,
+        "PQ_ci95": [
+          0.5659,
+          0.6019
+        ]
+      },
+      "open_set": {
+        "a_ose_iou01": 39,
+        "a_ose_iou01_ci95": [
+          25.0,
+          56.0
+        ],
+        "a_ose_iou05": 4,
+        "a_ose_debris_to_cell": 13,
+        "a_ose_microbe_to_cell": 26,
+        "total_gt_confounders": 1463,
+        "wilderness_impact": 0.0034,
+        "wilderness_impact_ci95": [
+          0.0022,
+          0.0048
+        ],
+        "p_known": 0.7777,
+        "p_known_plus_unknown": 0.7751
+      },
+      "contamination_clopper_pearson": {
+        "supported": true,
+        "tp": 33,
+        "fp": 0,
+        "fn": 0,
+        "tn": 159,
+        "sensitivity": {
+          "k": 33,
+          "n": 33,
+          "rate": 1.0,
+          "rate_pct": 100.0,
+          "ci95_lo_pct": 89.42,
+          "ci95_hi_pct": 100.0
+        },
+        "specificity": {
+          "k": 159,
+          "n": 159,
+          "rate": 1.0,
+          "rate_pct": 100.0,
+          "ci95_lo_pct": 97.71,
+          "ci95_hi_pct": 100.0
+        },
+        "precision": {
+          "k": 33,
+          "n": 33,
+          "rate": 1.0,
+          "rate_pct": 100.0,
+          "ci95_lo_pct": 89.42,
+          "ci95_hi_pct": 100.0
+        }
+      },
+      "latency_ms": {
+        "mean": 423.5,
+        "p50": 372.65,
+        "p95": 720.58
+      }
+    }
+  }
+}

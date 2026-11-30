@@ -1,0 +1,386 @@
+{
+  "created_at": "2026-11-24 09:14:17",
+  "zero_leakage_attestation": "Extracted EXCLUSIVELY from HCT116_Dev (112 split) + public_train_v3 + synthetic defocus. 0 samples from HCT116_Locked_Test or Tier-3.",
+  "focus_abstention_profile": {
+    "n_infocus_objects": 3586,
+    "n_outfocus_objects": 1072,
+    "n_real_96well_meniscus_objects": 6420,
+    "features": {
+      "boundary_acuity_snr": {
+        "in_focus": {
+          "n": 3586,
+          "p10": 14.3368,
+          "p25": 23.5213,
+          "median": 33.5662,
+          "p75": 45.7415,
+          "p90": 63.4129,
+          "mean": 38.2003,
+          "std": 24.5502
+        },
+        "out_of_focus_phase_ghost": {
+          "n": 1072,
+          "p10": 2.0745,
+          "p25": 2.5139,
+          "median": 3.002,
+          "p75": 4.3401,
+          "p90": 14.9252,
+          "mean": 5.2813,
+          "std": 5.1338
+        },
+        "real_96well_meniscus": {
+          "n": 6420,
+          "p10": 13.9843,
+          "p25": 20.8726,
+          "median": 30.4618,
+          "p75": 42.0421,
+          "p90": 56.0877,
+          "mean": 32.5814,
+          "std": 15.1534
+        },
+        "separation": {
+          "roc_auc": 0.9771,
+          "optimal_youden_cutoff": 18.7214,
+          "youden_j": 0.8141,
+          "tpr_infocus_retention": 0.8374,
+          "tnr_blur_rejection": 0.9767
+        }
+      },
+      "mtf_sharpness_ratio": {
+        "in_focus": {
+          "n": 3586,
+          "p10": 0.3931,
+          "p25": 0.6342,
+          "median": 1.3025,
+          "p75": 5.7214,
+          "p90": 25.5852,
+          "mean": 10.4778,
+          "std": 49.0871
+        },
+        "out_of_focus_phase_ghost": {
+          "n": 1072,
+          "p10": 0.032,
+          "p25": 0.0604,
+          "median": 0.2383,
+          "p75": 0.5575,
+          "p90": 1.102,
+          "mean": 0.4856,
+          "std": 0.8435
+        },
+        "real_96well_meniscus": {
+          "n": 6420,
+          "p10": 1.1028,
+          "p25": 1.8939,
+          "median": 3.8373,
+          "p75": 7.5262,
+          "p90": 12.1731,
+          "mean": 5.6355,
+          "std": 5.7134
+        },
+        "separation": {
+          "roc_auc": 0.8705,
+          "optimal_youden_cutoff": 0.4324,
+          "youden_j": 0.5714,
+          "tpr_infocus_retention": 0.8765,
+          "tnr_blur_rejection": 0.695
+        }
+      },
+      "secondary_ring_ratio": {
+        "in_focus": {
+          "n": 3586,
+          "p10": 0.0773,
+          "p25": 0.1657,
+          "median": 0.2902,
+          "p75": 0.5,
+          "p90": 0.7913,
+          "mean": 0.3739,
+          "std": 0.3068
+        },
+        "out_of_focus_phase_ghost": {
+          "n": 1072,
+          "p10": 0.0643,
+          "p25": 0.1357,
+          "median": 0.2837,
+          "p75": 0.5264,
+          "p90": 0.8279,
+          "mean": 0.3973,
+          "std": 0.4453
+        },
+        "real_96well_meniscus": {
+          "n": 6420,
+          "p10": 0.1174,
+          "p25": 0.1947,
+          "median": 0.3145,
+          "p75": 0.4687,
+          "p90": 0.6903,
+          "mean": 0.3657,
+          "std": 0.2529
+        },
+        "separation": {
+          "roc_auc": 0.4844,
+          "optimal_youden_cutoff": 0.4617,
+          "youden_j": 0.0295,
+          "tpr_infocus_retention": 0.7217,
+          "tnr_blur_rejection": 0.3078
+        }
+      },
+      "radial_ring_osc_flips": {
+        "in_focus": {
+          "n": 3586,
+          "p10": 1.0,
+          "p25": 1.0,
+          "median": 2.0,
+          "p75": 3.0,
+          "p90": 4.0,
+          "mean": 2.1445,
+          "std": 1.6277
+        },
+        "out_of_focus_phase_ghost": {
+          "n": 1072,
+          "p10": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p90": 1.0,
+          "mean": 0.2276,
+          "std": 0.5485
+        },
+        "real_96well_meniscus": {
+          "n": 6420,
+          "p10": 1.0,
+          "p25": 2.0,
+          "median": 2.0,
+          "p75": 3.0,
+          "p90": 3.0,
+          "mean": 2.1405,
+          "std": 0.9264
+        },
+        "separation": {
+          "roc_auc": 0.0943,
+          "optimal_youden_cutoff": 6.0,
+          "youden_j": -0.0212,
+          "tpr_infocus_retention": 0.9788,
+          "tnr_blur_rejection": 0.0
+        }
+      }
+    }
+  },
+  "magnification_regime_profile": {
+    "5x": {
+      "n_objects": 6,
+      "eq_diam_px": {
+        "n": 6,
+        "p10": 11.8667,
+        "p25": 16.0568,
+        "median": 16.6736,
+        "p75": 19.1545,
+        "p90": 21.0165,
+        "mean": 16.5189,
+        "std": 4.4925
+      },
+      "halo_width_px": {
+        "n": 6,
+        "p10": 2.0,
+        "p25": 2.25,
+        "median": 3.0,
+        "p75": 3.0,
+        "p90": 4.0,
+        "mean": 3.0,
+        "std": 1.0
+      },
+      "boundary_acuity_snr": {
+        "n": 6,
+        "p10": 12.2795,
+        "p25": 15.3118,
+        "median": 19.3913,
+        "p75": 21.892,
+        "p90": 29.8594,
+        "mean": 20.5101,
+        "std": 8.6402
+      },
+      "mtf_sharpness_ratio": {
+        "n": 6,
+        "p10": 8.2032,
+        "p25": 9.8004,
+        "median": 11.6369,
+        "p75": 13.7056,
+        "p90": 15.3218,
+        "mean": 11.7206,
+        "std": 3.0195
+      },
+      "internal_texture_snr": {
+        "n": 6,
+        "p10": 3.0704,
+        "p25": 6.3447,
+        "median": 7.1708,
+        "p75": 7.9892,
+        "p90": 9.876,
+        "mean": 6.7058,
+        "std": 3.4543
+      }
+    },
+    "10x": {
+      "n_objects": 2601,
+      "eq_diam_px": {
+        "n": 2601,
+        "p10": 9.9015,
+        "p25": 11.6174,
+        "median": 17.5897,
+        "p75": 24.5925,
+        "p90": 30.5497,
+        "mean": 19.1554,
+        "std": 9.2456
+      },
+      "halo_width_px": {
+        "n": 2601,
+        "p10": 4.0,
+        "p25": 5.0,
+        "median": 7.0,
+        "p75": 10.0,
+        "p90": 13.0,
+        "mean": 8.0334,
+        "std": 4.3225
+      },
+      "boundary_acuity_snr": {
+        "n": 2601,
+        "p10": 18.7079,
+        "p25": 25.8375,
+        "median": 34.0933,
+        "p75": 43.4302,
+        "p90": 55.8574,
+        "mean": 37.5268,
+        "std": 21.3017
+      },
+      "mtf_sharpness_ratio": {
+        "n": 2601,
+        "p10": 0.3511,
+        "p25": 0.5347,
+        "median": 0.9295,
+        "p75": 1.8873,
+        "p90": 3.8345,
+        "mean": 1.7077,
+        "std": 2.2371
+      },
+      "internal_texture_snr": {
+        "n": 2601,
+        "p10": 2.2842,
+        "p25": 3.4912,
+        "median": 5.2814,
+        "p75": 7.7214,
+        "p90": 10.5611,
+        "mean": 5.9528,
+        "std": 3.7775
+      }
+    },
+    "40x": {
+      "n_objects": 298,
+      "eq_diam_px": {
+        "n": 298,
+        "p10": 11.2102,
+        "p25": 14.1498,
+        "median": 17.499,
+        "p75": 20.591,
+        "p90": 24.7086,
+        "mean": 17.9985,
+        "std": 6.0071
+      },
+      "halo_width_px": {
+        "n": 298,
+        "p10": 3.0,
+        "p25": 4.0,
+        "median": 5.0,
+        "p75": 7.0,
+        "p90": 10.0,
+        "mean": 6.0638,
+        "std": 3.2096
+      },
+      "boundary_acuity_snr": {
+        "n": 298,
+        "p10": 13.5594,
+        "p25": 19.5324,
+        "median": 25.3335,
+        "p75": 44.1614,
+        "p90": 62.4652,
+        "mean": 32.2394,
+        "std": 18.4418
+      },
+      "mtf_sharpness_ratio": {
+        "n": 298,
+        "p10": 0.2941,
+        "p25": 0.4052,
+        "median": 0.5504,
+        "p75": 0.7852,
+        "p90": 1.102,
+        "mean": 0.6616,
+        "std": 0.416
+      },
+      "internal_texture_snr": {
+        "n": 298,
+        "p10": 1.385,
+        "p25": 2.0786,
+        "median": 3.059,
+        "p75": 5.4015,
+        "p90": 7.859,
+        "mean": 3.9479,
+        "std": 2.6802
+      }
+    }
+  },
+  "nyquist_organelle_resolvability_curve": [
+    {
+      "diam_bin_px": "0-12",
+      "n_objects": 780,
+      "internal_texture_snr_median": 5.5833,
+      "internal_texture_snr_p75": 7.3756,
+      "resolvable_internal_organelle": false
+    },
+    {
+      "diam_bin_px": "12-18",
+      "n_objects": 723,
+      "internal_texture_snr_median": 5.5465,
+      "internal_texture_snr_p75": 7.472,
+      "resolvable_internal_organelle": false
+    },
+    {
+      "diam_bin_px": "18-28",
+      "n_objects": 985,
+      "internal_texture_snr_median": 4.2721,
+      "internal_texture_snr_p75": 8.1253,
+      "resolvable_internal_organelle": true
+    },
+    {
+      "diam_bin_px": "28-45",
+      "n_objects": 375,
+      "internal_texture_snr_median": 4.3998,
+      "internal_texture_snr_p75": 6.7664,
+      "resolvable_internal_organelle": true
+    },
+    {
+      "diam_bin_px": "45-80",
+      "n_objects": 41,
+      "internal_texture_snr_median": 6.779,
+      "internal_texture_snr_p75": 7.5586,
+      "resolvable_internal_organelle": true
+    },
+    {
+      "diam_bin_px": "80-300",
+      "n_objects": 1,
+      "internal_texture_snr_median": 8.4112,
+      "internal_texture_snr_p75": 8.4112,
+      "resolvable_internal_organelle": true
+    }
+  ],
+  "recommended_pat_v6_cutoffs": {
+    "abstention_boundary_acuity_snr_min": 18.7214,
+    "abstention_mtf_sharpness_ratio_min": 0.4324,
+    "abstention_secondary_ring_ratio_max": 0.4617,
+    "nyquist_internal_texture_diam_min_px": 18.0,
+    "magnification_regime_diam_cutoffs_px": {
+      "5x_low_mag_max_diam_px": 19.2,
+      "10x_standard_diam_range_px": [
+        9.9,
+        30.5
+      ],
+      "40x_high_mag_min_diam_px": 14.1
+    }
+  }
+}

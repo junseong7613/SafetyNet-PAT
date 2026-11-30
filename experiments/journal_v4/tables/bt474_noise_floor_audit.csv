@@ -1,0 +1,11 @@
+group_type,group,n,mean_gt_cells,count_mape_pct,ci95_lo,ci95_hi,median_ape_pct,signed_count_bias_pct
+cell_line,BT474,48,94.0,21.12,16.57,26.07,17.28,2.94
+cell_line,A172,32,86.6,11.9,9.18,14.78,9.76,-0.47
+cell_line,BV2,30,87.7,6.15,4.06,9.02,3.81,-1.55
+cell_line,Monocyte,26,28.0,7.5,4.9,10.46,5.8,-4.56
+cell_line,scCamAge,56,20.5,7.54,5.84,9.53,5.56,4.44
+aggregate,All_Non_BT474,144,50.5,8.21,7.04,9.45,5.88,0.48
+bt474_density_tier,BT474_<50,4,42.0,15.72,6.67,24.76,15.8,13.59
+bt474_density_tier,BT474_50-99,22,77.6,22.79,15.61,30.74,20.29,2.39
+bt474_density_tier,BT474_100-149,18,112.7,20.57,12.52,29.37,14.27,6.32
+bt474_density_tier,BT474_>=150,4,152.0,19.83,4.54,35.11,20.0,-19.83

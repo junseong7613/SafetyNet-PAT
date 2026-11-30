@@ -1,0 +1,86 @@
+{
+  "forbidden_eval_sets_indexed": {
+    "livecell_official_test_all": 1512,
+    "livecell_official_test_240_png": 238,
+    "neurips_official_tuning_101": 101,
+    "test_vault_pat_v3": 192,
+    "hct116_locked_test": 81,
+    "tier3_and_real_vault": 318
+  },
+  "total_forbidden_file_sha256": 2424,
+  "total_forbidden_pixel_sha256": 2108,
+  "final_training_corpus_size": 8611,
+  "final_file_sha256_overlaps": 0,
+  "final_pixel_sha256_overlaps": 0,
+  "leakage_pct": 0.0,
+  "neurips_raw_duplicates_excluded": 1,
+  "internal_90_10_split": {
+    "n_total": 8611,
+    "n_train": 7543,
+    "n_val": 1068,
+    "val_pct": 12.4,
+    "train_by_domain": {
+      "livecell_trainval": 3188,
+      "neurips_train": 1722,
+      "public_train_v3": 2633
+    },
+    "val_by_domain": {
+      "livecell_trainval": 539,
+      "neurips_train": 194,
+      "public_train_v3": 335
+    }
+  },
+  "heat_diffusion_verification": {
+    "device": "xpu",
+    "samples": [
+      {
+        "file_name": "SHSY5Y_Phase_B10_1_00d00h00m_1.tif",
+        "domain": "livecell_trainval",
+        "n_gt_crop": 35,
+        "n_recovered_iou75": 30,
+        "recovery_rate_iou75": 0.8571,
+        "flow_consistency": 0.9787
+      },
+      {
+        "file_name": "SHSY5Y_Phase_B10_1_00d00h00m_2.tif",
+        "domain": "livecell_trainval",
+        "n_gt_crop": 20,
+        "n_recovered_iou75": 20,
+        "recovery_rate_iou75": 1.0,
+        "flow_consistency": 0.9946
+      },
+      {
+        "file_name": "SHSY5Y_Phase_B10_1_00d00h00m_3.tif",
+        "domain": "livecell_trainval",
+        "n_gt_crop": 34,
+        "n_recovered_iou75": 34,
+        "recovery_rate_iou75": 1.0,
+        "flow_consistency": 0.9958
+      },
+      {
+        "file_name": "cell_00013.png",
+        "domain": "neurips_train",
+        "n_gt_crop": 3,
+        "n_recovered_iou75": 3,
+        "recovery_rate_iou75": 1.0,
+        "flow_consistency": 0.9984
+      },
+      {
+        "file_name": "cell_00013.png",
+        "domain": "neurips_train",
+        "n_gt_crop": 2,
+        "n_recovered_iou75": 2,
+        "recovery_rate_iou75": 1.0,
+        "flow_consistency": 0.9953
+      },
+      {
+        "file_name": "cell_00013.png",
+        "domain": "neurips_train",
+        "n_gt_crop": 4,
+        "n_recovered_iou75": 4,
+        "recovery_rate_iou75": 1.0,
+        "flow_consistency": 0.9981
+      }
+    ]
+  }
+}

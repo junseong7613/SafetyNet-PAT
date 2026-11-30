@@ -1,0 +1,102 @@
+{
+  "full_s3_68": {
+    "count_mape_mean": 11.149,
+    "count_mape_sd": 0.144,
+    "viab_mae_mean": 1.942,
+    "live_f1_all": 0.886,
+    "dead_f1_all": 0.9537,
+    "debris_f1_all": 0.937,
+    "dead_f1_phc": 0.9572,
+    "debris_f1_phc": 0.9451,
+    "dead_f1_bf": 0.9388,
+    "debris_f1_bf": 0.8764,
+    "dead_to_debris_pct": 0.084
+  },
+  "wo_outer_halo": {
+    "count_mape_mean": 11.301,
+    "count_mape_sd": 0.069,
+    "viab_mae_mean": 2.069,
+    "live_f1_all": 0.8868,
+    "dead_f1_all": 0.9535,
+    "debris_f1_all": 0.935,
+    "dead_f1_phc": 0.9572,
+    "debris_f1_phc": 0.9424,
+    "dead_f1_bf": 0.9377,
+    "debris_f1_bf": 0.8792,
+    "dead_to_debris_pct": 0.056
+  },
+  "wo_flow_mse": {
+    "count_mape_mean": 11.457,
+    "count_mape_sd": 0.268,
+    "viab_mae_mean": 1.958,
+    "live_f1_all": 0.8842,
+    "dead_f1_all": 0.9507,
+    "debris_f1_all": 0.9375,
+    "dead_f1_phc": 0.9527,
+    "debris_f1_phc": 0.9456,
+    "dead_f1_bf": 0.9419,
+    "debris_f1_bf": 0.8775,
+    "dead_to_debris_pct": 0.084
+  },
+  "base_60_dims": {
+    "count_mape_mean": 11.367,
+    "count_mape_sd": 0.174,
+    "viab_mae_mean": 2.033,
+    "live_f1_all": 0.8833,
+    "dead_f1_all": 0.9485,
+    "debris_f1_all": 0.9358,
+    "dead_f1_phc": 0.9509,
+    "debris_f1_phc": 0.9441,
+    "dead_f1_bf": 0.9386,
+    "debris_f1_bf": 0.8741,
+    "dead_to_debris_pct": 0.084
+  },
+  "base_59_dims": {
+    "count_mape_mean": 11.185,
+    "count_mape_sd": 0.253,
+    "viab_mae_mean": 1.988,
+    "live_f1_all": 0.8858,
+    "dead_f1_all": 0.9531,
+    "debris_f1_all": 0.936,
+    "dead_f1_phc": 0.9558,
+    "debris_f1_phc": 0.9444,
+    "dead_f1_bf": 0.9417,
+    "debris_f1_bf": 0.873,
+    "dead_to_debris_pct": 0.084
+  },
+  "single_obj_mlp": {
+    "count_mape_mean": 10.964,
+    "count_mape_sd": 0.236,
+    "viab_mae_mean": 1.918,
+    "live_f1_all": 0.888,
+    "dead_f1_all": 0.9526,
+    "debris_f1_all": 0.9346,
+    "dead_f1_phc": 0.9556,
+    "debris_f1_phc": 0.9423,
+    "dead_f1_bf": 0.9402,
+    "debris_f1_bf": 0.8779,
+    "dead_to_debris_pct": 0.084
+  },
+  "wo_soft_mape": {
+    "count_mape_mean": 11.613,
+    "count_mape_sd": 0.186,
+    "viab_mae_mean": 2.14,
+    "live_f1_all": 0.8845,
+    "dead_f1_all": 0.9513,
+    "debris_f1_all": 0.9355,
+    "dead_f1_phc": 0.9537,
+    "debris_f1_phc": 0.9442,
+    "dead_f1_bf": 0.9412,
+    "debris_f1_bf": 0.871,
+    "dead_to_debris_pct": 0.084
+  },
+  "s2_wo_halo_dog": {
+    "live_f1_all": 0.8447,
+    "dead_f1_all": 0.8797,
+    "debris_f1_all": 0.8608,
+    "dead_f1_phc": 0.901,
+    "debris_f1_phc": 0.8741,
+    "dead_f1_bf": 0.7766,
+    "debris_f1_bf": 0.7619
+  }
+}

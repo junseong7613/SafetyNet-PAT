@@ -1,0 +1,33 @@
+{
+  "paired_csv": "experiments\\journal_v4\\lab_verify_out\\_tmp_paired.csv",
+  "count_metrics": {
+    "n": 12,
+    "pearson_r": 0.9778,
+    "r2_linear": 0.9562,
+    "r2_identity": 0.8835,
+    "lins_ccc": 0.9303,
+    "ccc_ci95_lo": 0.8295,
+    "ccc_ci95_hi": 0.9826,
+    "mae": 7.417,
+    "mape_pct": 10.06,
+    "bland_altman_bias": -6.917,
+    "bland_altman_sd": 11.712,
+    "loa_lo": -29.872,
+    "loa_hi": 16.039
+  },
+  "viability_metrics": {
+    "n": 12,
+    "pearson_r": 0.991,
+    "r2_linear": 0.9821,
+    "r2_identity": 0.9819,
+    "lins_ccc": 0.9908,
+    "ccc_ci95_lo": 0.9715,
+    "ccc_ci95_hi": 0.9977,
+    "mae": 1.686,
+    "mape_pct": 2.77,
+    "bland_altman_bias": -0.123,
+    "bland_altman_sd": 2.766,
+    "loa_lo": -5.545,
+    "loa_hi": 5.3
+  }
+}

@@ -1,0 +1,5 @@
+alpha,nominal_coverage_pct,calibration_split,n_cal_samples,perceived_internal_mape_pct,unseen_test_mape_pct,optimism_gap_pp,count_conformal_q_pct,unseen_count_conformal_cov_pct,count_cov_collapse_pp,contam_raw_q_threshold,unseen_contam_clean_cov_pct,unseen_contam_clean_fp_pct,unseen_contam_recall_pct
+0.05,95.0,Image-Random (Same-Well Leaked),880,7.598,11.44,3.841,23.684,85.94,-9.06,0.0395,98.74,1.26,100.0
+0.05,95.0,Well-Disjoint OOF (Unseen Wells),471,9.948,11.44,1.492,33.333,94.79,-0.21,0.0202,93.08,6.92,100.0
+0.1,90.0,Image-Random (Same-Well Leaked),880,7.598,11.44,3.841,16.667,78.12,-11.88,0.0205,94.34,5.66,100.0
+0.1,90.0,Well-Disjoint OOF (Unseen Wells),471,9.948,11.44,1.492,24.561,86.98,-3.02,0.0165,81.13,18.87,100.0

@@ -1,0 +1,55 @@
+{
+  "profiled_at": "2026-11-23 16:25:32",
+  "split_used": "HCT116_Dev ONLY (zero locked_test access)",
+  "n_dev_images": 112,
+  "resolutions": {
+    "1024x768": 80,
+    "1410x827": 27,
+    "1165x865": 1,
+    "1164x863": 1,
+    "1148x867": 1,
+    "1153x823": 1,
+    "1137x799": 1
+  },
+  "color_temperature_bgr_tint": {
+    "mean_RGB": [
+      88.34,
+      92.98,
+      91.31
+    ],
+    "mean_B_minus_R": 2.96,
+    "p90_B_minus_R": 46.89,
+    "mean_G_minus_R": 4.63
+  },
+  "empty_media_noise_floor": {
+    "median_MAD_bg": 0.02326,
+    "p10_p90_MAD_bg": [
+      0.00581,
+      0.11047
+    ],
+    "median_std_bg": 0.04801
+  },
+  "phase_halo_saturation": {
+    "mean_pct_ge_250": 0.109,
+    "p90_pct_ge_250": 0.291,
+    "max_pct_ge_250": 1.859,
+    "median_p995_intensity": 174.5
+  },
+  "colony_interior_shade_off": {
+    "n_colony_fields": 96,
+    "median_interior_to_rim_ratio": 1.138,
+    "p25_p75_ratio": [
+      0.974,
+      1.453
+    ],
+    "implied_contrast_attenuation_pct": -13.8
+  },
+  "fine_floating_debris_2_17px": {
+    "mean_count_per_fov": 22.1,
+    "median_count_per_fov": 0.0,
+    "p90_count_per_fov": 22.9,
+    "median_area_px": 20.0,
+    "median_eq_diameter_px": 5.05,
+    "median_contrast_delta": 0.0542
+  }
+}

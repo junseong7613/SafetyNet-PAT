@@ -1,0 +1,20 @@
+{
+  "model_version": "SafetyNet-PAT-v3.11-Canonical-Base59-MLP-1View",
+  "weights_path": "src/weights/safety_net_pat_canonical.pt",
+  "sha256": "be104dd347ebc80a2d34defc492a60962e0cdaf9fa9476a1f33eac901c492f12",
+  "total_parameters": 4424416,
+  "tta_views": 1,
+  "in_dim": 59,
+  "stage3_arch": "mlp",
+  "cell_count_mape": 0.1134,
+  "unfiltered_stress_mape": 0.3251,
+  "viability_mae": 0.0213,
+  "live_cell_f1": 0.8808,
+  "dead_cell_f1": 0.9514,
+  "non_cellular_debris_f1": 0.9356,
+  "conformal_contam_fn_rate": 0.0,
+  "contam_precision": 1.0,
+  "xpu_mean_latency_ms": 166.86,
+  "xpu_p50_latency_ms": 146.05,
+  "xpu_p95_latency_ms": 269.1
+}

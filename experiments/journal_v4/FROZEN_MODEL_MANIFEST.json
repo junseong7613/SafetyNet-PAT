@@ -1,0 +1,99 @@
+{
+  "frozen_at": "2026-11-23 07:59:15",
+  "model_version": "SafetyNet-PAT-v3.11-FullLIVECell-NoBgRing-Spatial68-TTA4",
+  "weights": {
+    "safety_net_pat_v3.pt": {
+      "path": "src/weights/safety_net_pat_v3.pt",
+      "size_bytes": 9271443,
+      "sha256": "d5a0d28345a9c80025fd8362da3ce341f40e63efb966be6c579a652e91df4113"
+    },
+    "safety_net_universal.pt": {
+      "path": "src/weights/safety_net_universal.pt",
+      "size_bytes": 8711219,
+      "sha256": "cd882d67134203f211d3ab2be73e9c15f40d3840078d4392d7eece6ff2e71de2"
+    }
+  },
+  "architecture_config": {
+    "work_size": 384,
+    "in_dim": 68,
+    "num_classes": 5,
+    "instance_mode": "flow",
+    "tta_views": 4,
+    "flow_params": {
+      "fg_thr": 0.62,
+      "sink_thr": 6,
+      "n_steps": 58,
+      "min_area": 24,
+      "unit_step": true,
+      "sink_k": 5,
+      "soft_tau": 0.25
+    },
+    "bg_logit_bias": 0.0,
+    "conformal_deadband": 0.39146065972745414,
+    "n_conformal_cal_scores": 128
+  },
+  "parameters": {
+    "stage1_universal": 2127040,
+    "stage2_pat_instance_unet": 2118267,
+    "stage3_cross_object_transformer": 172613,
+    "total_parameters": 4417920,
+    "budget_limit": 4500000,
+    "within_budget": true
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "cpu": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+    "xpu_device": "Intel(R) Arc(TM) 130V GPU (8GB)"
+  },
+  "latency_ms": {
+    "xpu_n192": {
+      "mean": 243.16,
+      "p50": 222.8,
+      "p95": 343.99,
+      "min": 176.64,
+      "max": 428.68
+    },
+    "cpu_pure_n40": {
+      "mean": 968.72,
+      "p50": 954.03,
+      "p95": 1167.53,
+      "min": 836.33,
+      "max": 1388.99
+    }
+  },
+  "official_benchmarks": {
+    "lv1_evaluate": {
+      "fn_rate": 0.0,
+      "contaminant_recall": 1.0,
+      "debris_fp_rate": 0.0,
+      "clean_fp_rate": 0.0,
+      "mean_latency_ms": 80.24,
+      "passed": true
+    },
+    "lv2_evaluate_universal": {
+      "total_real_test_images": 318,
+      "adherent_fp_rate": 0.0339,
+      "suspension_fp_rate": 0.0,
+      "pure_microbe_recall": 1.0,
+      "multiscale_10x_40x_recall": 0.9444,
+      "auto_vs_known_mag_gap": 0.0,
+      "mean_static_latency_ms": 143.33,
+      "passed": true
+    },
+    "pat_v3_evaluate": {
+      "total_pat_samples": 192,
+      "cell_count_mape": 0.1144,
+      "unfiltered_stress_mape": 0.3547,
+      "viability_mae": 0.0189,
+      "live_cell_f1": 0.8828,
+      "dead_cell_f1": 0.953,
+      "non_cellular_debris_f1": 0.9354,
+      "conformal_contam_fn_rate": 0.0,
+      "contam_precision": 1.0,
+      "mean_latency_ms": 248.39,
+      "api_cost_usd_per_image": 0.0,
+      "metrics_passed_count": "6/7",
+      "pat_v3_all_7_passed": false
+    }
+  }
+}
