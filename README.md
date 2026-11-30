@@ -16,6 +16,17 @@ Standard cell segmentation models often produce overconfident false positives un
   - **NeurIPS 2022 CellSeg & Perturbation Ablations:** Cross-domain generalization and defocus AURC benchmarking against **Cellpose-cyto3**, **Cellpose-livecell**, and **Classical-Watershed**.
 - **Workbench v5.0:** Offline web UI supporting tiled high-resolution segmentation, physical unit calibration, and before/after comparative auditing (9/9 integration tests passed).
 
+## Visual Overview & Quantitative Benchmarks
+
+### Benchmark & Optical Audit Results
+| Qualitative Comparison (GT vs. Baselines vs. v7.0) | Defocus Risk-Coverage (AURC) |
+| :---: | :---: |
+| ![Qualitative Comparison](docs/fig4_qualitative_gt_vs_sota_vs_v7.png) | ![Risk-Coverage AURC](docs/fig3_track3_risk_coverage_aurc_v7.png) |
+
+| LIVECell Official Split (AP / F1) | Fair Perturbation Ablation |
+| :---: | :---: |
+| ![LIVECell Benchmark](docs/fig1_track1_ap_f1_v7.png) | ![Ablation Analysis](docs/fig2_track2_fair_ablation_mpq_v7.png) |
+
 ## 3. Repository Structure
 ```text
 .
